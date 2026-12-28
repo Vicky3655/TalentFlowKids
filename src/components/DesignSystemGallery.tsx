@@ -12,6 +12,7 @@ import { TemplateCard } from './TemplateCard';
 import { TemplateLightbox } from './TemplateLightbox';
 import { downloadTextFile } from '../utils/exportTemplate';
 import { TalentFarmLogo } from './TalentFarmLogo';
+import toddlerGardenMockup from '../assets/images/mockup_toddler_calm_garden_1796163052186.jpg';
 
 type CategoryFilter = 'all' | TemplateCategory;
 type KindFilter = 'all' | TemplateKind;
@@ -146,7 +147,7 @@ export const DesignSystemGallery: React.FC<{ onOpenToddlerApp: () => void }> = (
                 >
                   <div className="h-full min-h-[260px] w-full overflow-hidden bg-white p-3">
                     <img
-                      src="/src/assets/images/mockup_toddler_calm_garden_1796163052186.jpg"
+                      src={toddlerGardenMockup}
                       alt="Talent Farm minimalist toddler calm garden template preview"
                       referrerPolicy="no-referrer"
                       className="h-full w-full rounded-xl object-cover transition-transform duration-200 group-hover:scale-[1.015]"

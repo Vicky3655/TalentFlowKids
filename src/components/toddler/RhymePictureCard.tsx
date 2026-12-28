@@ -1,13 +1,19 @@
 import React, { useState } from 'react';
 import { NurseryRhymeCard } from '../../data/nurseryRhymesBook';
+import twinkleNightImg from '../../assets/images/rhyme_twinkle_night_1796679283993.jpg';
+import pondFrogsImg from '../../assets/images/rhyme_pond_frogs_1796679285595.jpg';
+import meadowLambImg from '../../assets/images/rhyme_meadow_lamb_1796679285920.jpg';
+import spiderSunImg from '../../assets/images/rhyme_spider_sun_1796679286445.jpg';
+import orchardCrittersImg from '../../assets/images/rhyme_orchard_critters_1796679286933.jpg';
+import nurseryShelfImg from '../../assets/images/rhyme_nursery_shelf_1796679287316.jpg';
 
 export const RHYME_GENERATED_IMAGES = {
-  twinkleNight: '/src/assets/images/rhyme_twinkle_night_1796679283993.jpg',
-  pondFrogs: '/src/assets/images/rhyme_pond_frogs_1796679285595.jpg',
-  meadowLamb: '/src/assets/images/rhyme_meadow_lamb_1796679285920.jpg',
-  spiderSun: '/src/assets/images/rhyme_spider_sun_1796679286445.jpg',
-  orchardCritters: '/src/assets/images/rhyme_orchard_critters_1796679286933.jpg',
-  nurseryShelf: '/src/assets/images/rhyme_nursery_shelf_1796679287316.jpg',
+  twinkleNight: twinkleNightImg,
+  pondFrogs: pondFrogsImg,
+  meadowLamb: meadowLambImg,
+  spiderSun: spiderSunImg,
+  orchardCritters: orchardCrittersImg,
+  nurseryShelf: nurseryShelfImg,
 } as const;
 
 const PHOTO_BY_RHYME_ID: Record<string, { src: string; alt: string }> = {

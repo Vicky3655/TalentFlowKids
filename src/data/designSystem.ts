@@ -1,3 +1,10 @@
+import mockupPosterImg from '../assets/images/mockup_design_system_poster_1796163050528.jpg';
+import mockupAuthHubImg from '../assets/images/mockup_shared_auth_hub_1796163050813.jpg';
+import mockupParentGateImg from '../assets/images/mockup_parent_gated_settings_1796163050115.jpg';
+import mockupToddlerGardenImg from '../assets/images/mockup_toddler_calm_garden_1796163052186.jpg';
+import mockupSecondaryHubImg from '../assets/images/mockup_secondary_mentorship_hub_1796163052224.jpg';
+import mockupAccessibilityImg from '../assets/images/mockup_accessibility_calm_tools_1796163051715.jpg';
+
 export interface ColorToken {
   name: string;
   cssVar: string;
@@ -306,7 +313,7 @@ export const MOCKUP_PLATES: TemplatePlateMeta[] = [
     dimensions: '16:9 Concept Plate',
     rationale: 'High-level visual overview plate illustrating color chips, typographic hierarchy, and three mode cards.',
     keyTokens: ['Editorial Poster', 'Color Chips', 'Mode Comparison'],
-    imageSrc: '/src/assets/images/mockup_design_system_poster_1796163050528.jpg',
+    imageSrc: mockupPosterImg,
   },
   {
     id: 'mockup-auth-hub',
@@ -319,7 +326,7 @@ export const MOCKUP_PLATES: TemplatePlateMeta[] = [
     dimensions: '16:9 Concept Plate',
     rationale: 'Shows device framing and gentle sprout branding across the shared parent sign-in and child picker.',
     keyTokens: ['Device Wireframe', 'Botanical Icon', 'Profile Picker'],
-    imageSrc: '/src/assets/images/mockup_shared_auth_hub_1796163050813.jpg',
+    imageSrc: mockupAuthHubImg,
   },
   {
     id: 'mockup-parent-gate',
@@ -332,7 +339,7 @@ export const MOCKUP_PLATES: TemplatePlateMeta[] = [
     dimensions: '16:9 Concept Plate',
     rationale: 'Visualizes step transitions from #E3EEFF hold ring through PIN keypad and #E3F6EA lock state.',
     keyTokens: ['5-Step Sequence', 'PIN Keypad', 'Lock Confirmation'],
-    imageSrc: '/src/assets/images/mockup_parent_gated_settings_1796163050115.jpg',
+    imageSrc: mockupParentGateImg,
   },
   {
     id: 'mockup-toddler-garden',
@@ -345,7 +352,7 @@ export const MOCKUP_PLATES: TemplatePlateMeta[] = [
     dimensions: '16:9 Concept Plate',
     rationale: 'Demonstrates how soft flat-vector botanical art sits peacefully inside clean sky-blue cards.',
     keyTokens: ['Gentle Illustrations', 'Sky Blue Canvas', '72px Controls'],
-    imageSrc: '/src/assets/images/mockup_toddler_calm_garden_1796163052186.jpg',
+    imageSrc: mockupToddlerGardenImg,
   },
   {
     id: 'mockup-secondary-hub',
@@ -358,7 +365,7 @@ export const MOCKUP_PLATES: TemplatePlateMeta[] = [
     dimensions: '16:9 Concept Plate',
     rationale: 'Fills the missing secondary hub slot with crisp white project cards and mentor scheduling.',
     keyTokens: ['Desktop Studio', 'Mentor Header', '4-Column Grid'],
-    imageSrc: '/src/assets/images/mockup_secondary_mentorship_hub_1796163052224.jpg',
+    imageSrc: mockupSecondaryHubImg,
   },
   {
     id: 'mockup-accessibility-tools',
@@ -371,7 +378,7 @@ export const MOCKUP_PLATES: TemplatePlateMeta[] = [
     dimensions: '16:9 Concept Plate',
     rationale: 'Highlights contrast polarity shifts between pale paper reading, deep navy focus, and sky calm.',
     keyTokens: ['Reading Ruler', 'Deep Navy Focus', 'Breathing Circles'],
-    imageSrc: '/src/assets/images/mockup_accessibility_calm_tools_1796163051715.jpg',
+    imageSrc: mockupAccessibilityImg,
   },
 ];
 
